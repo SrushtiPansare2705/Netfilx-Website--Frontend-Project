@@ -88,6 +88,7 @@
     gap: 10px;
     flex-wrap: wrap;
     justify-content: center;
+    position: relative;
 }
 
 .email-box input {
@@ -97,6 +98,8 @@
     outline: none;
     background-color: #000;
     color: #fff;
+    transition: all 0.2s ease-in-out;
+    position: absolute;
 }
 
 .email-box button {
