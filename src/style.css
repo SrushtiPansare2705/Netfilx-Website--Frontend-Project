@@ -152,6 +152,7 @@ body {
     flex-wrap: wrap;
 
     justify-content: center;
+    position: relative;
 }
 
 .email-box input {
@@ -167,6 +168,7 @@ body {
     background-color: rgba(0, 0, 0, 0.7);
 
     color: #fff;
+<<<<<<< HEAD:src/style.css
 
     font-size: 16px;
 
@@ -175,6 +177,10 @@ body {
 
 .email-box input::placeholder {
     color: #aaa;
+=======
+    transition: all 0.2s ease-in-out;
+    position: absolute;
+>>>>>>> bd1981398ea1755061863a43ecef19fe3574a0ed:style.css
 }
 
 .email-box button {
