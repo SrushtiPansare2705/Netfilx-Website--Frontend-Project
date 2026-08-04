@@ -2,198 +2,21 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>Netflix Clone</title>
-    <link rel="stylesheet" href="style.css">
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
         integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 
 <body>
+    <div id="root"></div>
 
-    <div class="main">
-        <div class="back-img">
-
-            <!-- Header -->
-            <header class="header">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Logonetflix.png" class="logo">
-
-                <div class="header-right">
-                    <select>
-                        <option>English</option>
-                        <option>hindi</option>
-                    </select>
-                    <button class="sign-in">Sign In</button>
-                </div>
-            </header>
-
-            <!-- Hero Section -->
-            <section class="hero">
-                <div class="div-content"></div>
-
-                <div class="hero-content">
-                    <h1>Unlimited movies, shows, and more</h1>
-                    <h3>Starts at ₹149. Cancel at any time.</h3>
-                    <p>Ready to watch? Enter your email to create or restart your membership.</p>
-
-                    <div class="email-box">
-                        <input type="email" placeholder="Email address">
-                        <button>Get Started <i class="fa-solid fa-angle-right"></i></button>
-                    </div>
-                </div>
-            </section>
-        </div>
-        <!-- treading section -->
-        <section class="trending">
-            <h2>Trending Now</h2>
-
-            <div class="trending-row">
-                <div class="but">
-                    <button><i class="fa-solid fa-angle-right"></i></button>
-                </div>
-                <div class="card">
-                    <span class="rank">1</span>
-                    <img src="https://occ-0-2484-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABVwkctHoZyXX6x_Wh9ZoVju5V4_FsQpH0O4FmVxA5gQak9__L6X8OV0HBUaKnNLEe1VsXAOZDZmReBW8xLKNTBlXHs4h-llwpiBovnFEX_9QTQYqjZ0Hai2pZSdzgoYilvYw.jpg?r=e8a"
-                        alt="Movie 1">
-                </div>
-
-                <div class="card">
-                    <span class="rank">2</span>
-                    <img src="https://occ-0-2484-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABdMV-HZH6NUQ4JzFQwMEwjBSPGMpK6LyHgHQA--Ltd61GC5AD4uc7CTp_c7knmrBLo5he7BkKB1jK7q5vG4jZWaZRtHjWxxUTnczNbIDnZabra5ociBeiC-bcNRC1BMyf8Zl.jpg?r=f34"
-                        alt="Movie 2">
-                </div>
-
-                <div class="card">
-                    <span class="rank">3</span>
-                    <img src="https://occ-0-2484-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABY2_EC-g09WUfVf1SHef_vI5NIe0eBz4U-6zDMhmzjs0cA9jTeIeDqT6tYJ5Rt-hxRpGrlE537JJSyT6LTdh5hknoruv_ydBRV4.jpg?r=0e8"
-                        alt="Movie 3">
-                </div>
-
-                <div class="card">
-                    <span class="rank">4</span>
-                    <img src="https://occ-0-2484-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABXrjUCgGHsbjAA619W2iDa77-ByFKt3ODuNlZCm_iaJHI-2wIKpo64ZgPm_LHvksS0DCY-MlwmB7M59oXTgK5C1N408_WezYMhhDzOd1S5Vr_ZMfNwKXWIeZXdOhZ9jLFVk9.jpg?r=dff"
-                        alt="Movie 4">
-                </div>
-
-                <div class="card">
-                    <span class="rank">5</span>
-                    <img src="https://occ-0-2484-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABQvHFiawWxEI_Gxvdit-OjBFmXo0qgW9P1I3HGTVMpm1QjgceLkrPinPJcTM91FLdcneyoHxYxCS7LxpLr6zCM6LMegPCtA_Urc.jpg?r=902"
-                        alt="Movie 5">
-                </div>
-
-                <div class="card">
-                    <span class="rank">6</span>
-                    <img src="https://occ-0-2484-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABb8-zieNHzR-0TSVZM8BoWbx-Zp1bE43rsozMOwmADdARfaLDGMvmImWS32K7YiKj7XDWycD21KthZcnViQlYI6IGJeo-Sc6q8I.jpg?r=32c"
-                        alt="Movie 6">
-                </div>
-
-                <div class="card">
-                    <span class="rank">7</span>
-                    <img src="https://occ-0-2484-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABZsVE1PjBMN3aNUN8bNcXfa2aA1kx0mbw-KrzCrF9UtE5_ozUCiQ-OH57wPlsOjtXuPavBYP-E-D-v5t7fz4Wai8Wv4jmnpt6tc.jpg?r=4a4"
-                        alt="Movie 7">
-                </div>
-
-                <div class="card">
-                    <span class="rank">8</span>
-                    <img src="https://occ-0-2484-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABXsERu0jxHBUV4fl6lvzuekLxVDnkJWqKRy8Qqa2I7LS3CcUZelrN-I14Tk3MSfk2ny6w2k1VHDGPxH7qJ-2NpWGbf6zguEjxf8.jpg?r=e5d"
-                        alt="Movie 8">
-                </div>
-
-                <div class="card">
-                    <span class="rank">9</span>
-                    <img src="https://occ-0-2484-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABZyst6jt4Yq-JEjIX8uuXYQ4Qsd_zOsYd6WsuDrpAiw78iqqFZQFjkyU_rl-LyYfrrEc5SD4D4ZWcFt-CwuurxvW_9sW12Z-gf-w_xYcKF7571oLx6v2HrMZzwaojuntQjcy.jpg?r=62a"
-                        alt="Movie 9">
-                </div>
-
-                <div class="card">
-                    <span class="rank">10</span>
-                    <img src="https://occ-0-2484-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABSyEWnhjTjuqFw870rBScEnV2gTha0Gl7BmfSsX5e3RtJIM1eTzpnMRcInEiAcPfZDDUb75hwAh6s010xLSwWZvaH1iuN7CpRok.jpg?r=273"
-                        alt="Movie ">
-                </div>
-                <div class="but">
-                    <button><i class="fa-sharp fa-solid fa-angle-left"></i></button>
-                </div>
-
-            </div>
-        </section>
-        <!-- MORE REASONS -->
-        <section class="reasons">
-            <h2>More reasons to join</h2>
-
-            <div class="cards">
-                <div class="car">
-                    <h3>Enjoy on your TV</h3>
-                    <p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV and more.</p>
-                </div>
-
-                <div class="car">
-                    <h3>Download your shows to watch offline</h3>
-                    <p>Save your favourites easily and always have something to watch.</p>
-                </div>
-
-                <div class="car">
-                    <h3>Watch everywhere</h3>
-                    <p>Stream unlimited movies and TV shows on your phone, tablet, laptop and TV.</p>
-                </div>
-
-                <div class="car">
-                    <h3>Create profiles for kids</h3>
-                    <p>Send kids on adventures with their favourite characters.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- FAQ -->
-        <section class="faq">
-            <h2>Frequently Asked Questions</h2>
-
-            <div class="faq-box">What is Netflix? <span>+</span></div>
-            <div class="faq-box">How much does Netflix cost? <span>+</span></div>
-            <div class="faq-box">Where can I watch? <span>+</span></div>
-            <div class="faq-box">How do I cancel? <span>+</span></div>
-            <div class="faq-box">What can I watch on Netflix? <span>+</span></div>
-            <div class="faq-box">Is Netflix good for kids? <span>+</span></div>
-        </section>
-
-        <!-- EMAIL -->
-        <section class="email">
-            <p>Ready to watch? Enter your email to create or restart your membership.</p>
-
-            <div class="email-box">
-                <input type="email" placeholder="Email address">
-                <button>Get Started <i class="fa-solid fa-angle-right"></i></button>
-            </div>
-        </section>
-
-        <!-- FOOTER -->
-        <footer>
-            <p>Questions? Call 000-800-919-1743</p>
-
-            <div class="footer-links">
-                <a>FAQ</a>
-                <a>Help Centre</a>
-                <a>Account</a>
-                <a>Media Centre</a>
-                <a>Investor Relations</a>
-                <a>Jobs</a>
-                <a>Ways to Watch</a>
-                <a>Terms of Use</a>
-                <a>Privacy</a>
-                <a>Cookie Preferences</a>
-                <a>Corporate Information</a>
-                <a>Contact Us</a>
-            </div>
-
-            <select>
-                <option>English</option>
-            </select>
-
-            <p class="netflix">Netflix India</p>
-        </footer>
-
-
-    </div>
+    <script type="module" src="/src/main.jsx"></script>
 </body>
 
 </html>
