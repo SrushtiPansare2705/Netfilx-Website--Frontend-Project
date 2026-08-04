@@ -1,3 +1,5 @@
+/* ================= RESET ================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -41,22 +43,16 @@ body {
 .header-right select {
     background: transparent;
     color: white;
-
     border: 1px solid grey;
-
     padding: 6px 10px;
 }
 
 .sign-in {
     background: red;
     color: white;
-
     border: none;
-
     padding: 7px 15px;
-
     cursor: pointer;
-
     border-radius: 4px;
 }
 
@@ -68,75 +64,52 @@ body {
 /* ================= HERO ================= */
 
 .back-img {
-
     background-image: url("https://assets.nflxext.com/ffe/siteui/vlv3/cc73e7c7-7860-4ef4-8fc8-1baf24569d2f/web/IN-en-20260126-TRIFECTA-perspective_90d714e8-acc9-4253-ab46-ca6b349c1989_large.jpg");
 
     background-size: cover;
-
     background-position: center;
-
     background-repeat: no-repeat;
 }
 
 .hero {
-
     height: 100vh;
-
     position: relative;
-
     color: white;
 }
 
 .div-content {
-
     position: absolute;
-
     width: 100%;
-
     height: 100%;
-
     background: rgba(0, 0, 0, 0.6);
 }
 
 .hero-content {
-
     position: relative;
-
     height: 100%;
 
     display: flex;
-
     flex-direction: column;
-
     justify-content: center;
-
     align-items: center;
 
     text-align: center;
-
     padding: 0 20px;
 }
 
 .hero-content h1 {
-
     font-size: 3rem;
-
     font-weight: bold;
-
     max-width: 800px;
 }
 
 .hero-content h3 {
-
     margin: 20px 0;
-
     font-size: 1.5rem;
 }
 
 .hero-content p {
-
     font-size: 1.1rem;
-
     margin-bottom: 20px;
 }
 
@@ -144,49 +117,39 @@ body {
 /* ================= EMAIL BOX ================= */
 
 .email-box {
-
     display: flex;
-
     gap: 10px;
-
     flex-wrap: wrap;
-
     justify-content: center;
     position: relative;
 }
 
 .email-box input {
-
     padding: 15px;
-
     width: 300px;
 
     border: 1px solid #777;
-
     outline: none;
 
     background-color: rgba(0, 0, 0, 0.7);
-
     color: #fff;
-<<<<<<< HEAD:src/style.css
 
     font-size: 16px;
-
     border-radius: 4px;
+
+    transition: all 0.2s ease-in-out;
+}
+
+.email-box input:focus {
+    border-color: white;
 }
 
 .email-box input::placeholder {
     color: #aaa;
-=======
-    transition: all 0.2s ease-in-out;
-    position: absolute;
->>>>>>> bd1981398ea1755061863a43ecef19fe3574a0ed:style.css
 }
 
 .email-box button {
-
     background: red;
-
     color: white;
 
     border: none;
@@ -208,30 +171,22 @@ body {
 /* ================= TRENDING ================= */
 
 .trending {
-
     padding: 30px 50px;
 }
 
 .trending h2 {
-
     font-size: 26px;
-
     margin-bottom: 20px;
 }
 
 .trending-container {
-
     display: flex;
-
     align-items: center;
-
     gap: 15px;
 }
 
 .trending-row {
-
     display: flex;
-
     gap: 20px;
 
     overflow-x: auto;
@@ -248,16 +203,12 @@ body {
 }
 
 .card {
-
     position: relative;
-
     min-width: 200px;
 }
 
 .card img {
-
     width: 100%;
-
     height: 280px;
 
     object-fit: cover;
@@ -268,15 +219,12 @@ body {
 }
 
 .rank {
-
     position: absolute;
 
     left: -25px;
-
     bottom: 10px;
 
     font-size: 90px;
-
     font-weight: bold;
 
     color: black;
@@ -287,19 +235,15 @@ body {
 }
 
 .slider-button {
-
     display: flex;
 
     align-items: center;
-
     justify-content: center;
 
     min-width: 45px;
-
     height: 80px;
 
     background: #333;
-
     color: white;
 
     border: none;
@@ -319,26 +263,20 @@ body {
 /* ================= MORE REASONS ================= */
 
 .reasons {
-
     padding: 60px 10%;
 }
 
 .reasons h2 {
-
     font-size: 32px;
-
     margin-bottom: 30px;
 }
 
 .cards {
-
     display: flex;
-
     gap: 20px;
 }
 
 .car {
-
     background: linear-gradient(145deg,
             #1b1b3a,
             #0f0f1f);
@@ -353,16 +291,12 @@ body {
 }
 
 .car h3 {
-
     font-size: 20px;
-
     margin-bottom: 15px;
 }
 
 .car p {
-
     color: #ccc;
-
     line-height: 1.5;
 }
 
@@ -370,19 +304,15 @@ body {
 /* ================= FAQ ================= */
 
 .faq {
-
     padding: 60px 10%;
 }
 
 .faq h2 {
-
     font-size: 32px;
-
     margin-bottom: 25px;
 }
 
 .faq-box {
-
     background: #303030;
 
     padding: 25px;
@@ -392,7 +322,6 @@ body {
     display: flex;
 
     justify-content: space-between;
-
     align-items: center;
 
     font-size: 22px;
@@ -407,14 +336,11 @@ body {
 }
 
 .faq-icon {
-
     font-size: 30px;
-
     font-weight: 300;
 }
 
 .faq-answer {
-
     background: #303030;
 
     padding: 25px;
@@ -434,16 +360,12 @@ body {
 /* ================= EMAIL SECTION ================= */
 
 .email {
-
     text-align: center;
-
     padding: 50px 10%;
 }
 
 .email p {
-
     font-size: 18px;
-
     margin-bottom: 20px;
 }
 
@@ -451,14 +373,11 @@ body {
 /* ================= FOOTER ================= */
 
 footer {
-
     padding: 60px 10%;
-
     color: #999;
 }
 
 .footer-links {
-
     display: grid;
 
     grid-template-columns: repeat(4, 1fr);
@@ -469,7 +388,6 @@ footer {
 }
 
 footer a {
-
     color: #999;
 
     font-size: 14px;
@@ -484,7 +402,6 @@ footer a:hover {
 }
 
 footer select {
-
     padding: 8px;
 
     background: black;
@@ -495,7 +412,6 @@ footer select {
 }
 
 .netflix {
-
     margin-top: 20px;
 }
 
@@ -505,126 +421,124 @@ footer select {
 @media (max-width: 768px) {
 
     .header {
-
         padding: 20px;
-
     }
 
     .logo {
-
         width: 100px;
-
     }
 
     .hero-content h1 {
-
         font-size: 2rem;
-
     }
 
     .hero-content h3 {
-
         font-size: 1.2rem;
-
     }
 
     .hero-content p {
-
         font-size: 1rem;
-
     }
 
     .cards {
-
         flex-direction: column;
-
     }
 
     .footer-links {
-
         grid-template-columns: repeat(2, 1fr);
-
     }
 
     .trending {
-
         padding: 30px 20px;
-
     }
 
     .card {
-
         min-width: 160px;
-
     }
 
     .card img {
-
         height: 230px;
-
     }
 
     .slider-button {
-
         min-width: 35px;
-
         height: 60px;
-
         font-size: 20px;
-
-    }
-
-}
-
-
-@media (max-width: 480px) {
-
-    .header-right {
-
-        gap: 5px;
-
-    }
-
-    .header-right select {
-
-        width: 80px;
-
-    }
-
-    .sign-in {
-
-        padding: 7px 10px;
-
-    }
-
-    .hero-content h1 {
-
-        font-size: 1.7rem;
-
     }
 
     .email-box {
-
         width: 100%;
-
     }
 
     .email-box input {
+        width: 300px;
+    }
+}
 
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 480px) {
+
+    .header {
+        padding: 15px;
+    }
+
+    .header-right {
+        gap: 5px;
+    }
+
+    .header-right select {
+        width: 80px;
+    }
+
+    .sign-in {
+        padding: 7px 10px;
+    }
+
+    .hero-content {
+        padding: 0 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 1.7rem;
+    }
+
+    .hero-content h3 {
+        font-size: 1.1rem;
+    }
+
+    .hero-content p {
+        font-size: 0.9rem;
+    }
+
+    .email-box {
         width: 100%;
+        flex-direction: column;
+        align-items: center;
+    }
 
+    .email-box input {
+        width: 100%;
+        max-width: 400px;
     }
 
     .email-box button {
-
         width: 100%;
-
+        max-width: 400px;
     }
 
     .footer-links {
-
         grid-template-columns: 1fr;
-
     }
 
+    .reasons,
+    .faq {
+        padding: 40px 20px;
+    }
+
+    .reasons h2,
+    .faq h2 {
+        font-size: 26px;
+    }
 }
